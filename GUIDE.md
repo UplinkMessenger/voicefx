@@ -20,5 +20,5 @@ Where it runs:
 Test on this computer: `test/run.sh` (noise down, gain, the limiter, odd block sizes).
 
 **music_pack** (`music_pack.c`) is not of the microphone: it packs a circle's music without loss, as FLAC frames, where it
-is played from (macos/Runner/MusicLink.swift, windows/runner/spotify_sound.cpp), and lib/voice/flac.dart reads it. Test:
+is played from (macos/Runner/MusicLink.swift, windows/runner/spotify_sound.cpp), and Uplink's packages/uplink_voice/lib/flac.dart reads it. Test:
 `test/run_pack.sh` (bit for bit, and by the Mac's own FLAC decoder).
